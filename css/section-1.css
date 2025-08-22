@@ -1,0 +1,90 @@
+.section-1-card{
+    display: flex;
+    flex-direction: column;
+}
+h1{
+    font-family: Roboto;
+font-weight: 700;
+font-style: Bold;
+font-size: 64px;
+line-height: 100%;
+letter-spacing: 0px;
+
+}
+p{
+    font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: 0px;
+margin: 47px 0px;
+
+}
+button{
+    font-family: Roboto;
+font-weight: 500;
+font-style: Medium;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 1px;
+text-align: center;
+font-variant: small-caps;
+width: 193px;
+height: 51px;
+background-color: #0A775F;
+border-radius: 100px;
+color: white;
+border: none;
+}
+.kotta-div{
+    display: flex;
+    justify-content: space-between;
+    
+
+}
+.section-1-card{
+    width: 438px;
+    height: 376px;
+    margin-top: 130px;
+
+}
+.section-1-img1{
+    position: absolute;
+    left: 820px;
+    top: 140px;
+}
+.section-1-img2{
+    position: absolute;
+    left: 720px ;
+    top: 20px;
+}
+.section-1{
+    background-color: #F3D7B7;
+    padding-bottom: 257px;
+}
+.section-1-img2{
+    position: absolute;
+    left: 690px;
+    rotate: -80%;
+    bottom: 420px;
+    transform: rotate(360deg);
+
+    animation-name: anqov;
+    animation-duration: 7s;
+    animation-iteration-count: infinite;
+    }
+
+@keyframes anqov {
+    0%{
+        transform: rotate(120deg);
+    } 
+
+    50%{
+        transform: rotate(240deg);
+    }  
+
+    100%{
+        transform: rotate(360deg);
+    }     
+}

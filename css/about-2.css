@@ -1,0 +1,37 @@
+.about-2-bola{
+    width: 100%;
+    height: 510px;
+}
+.section-1-2-3{
+    background-color: #C99B67;
+    margin-bottom: 100px;
+}
+.about-2-text{
+   font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+color: white;
+line-height: 30px;
+letter-spacing: 0px;
+}
+.about-2-item{
+    font-family: Roboto;
+font-weight: 700;
+font-style: Bold;
+font-size: 70px;
+line-height: 100%;
+letter-spacing: 0px;
+font-variant: small-caps;
+color: white;
+
+}
+.about-2-img{
+    position: absolute;
+    left: 900px;
+    top: 1500px;
+}
+.about-bola-2{
+    width: 600px;
+    margin-right: 900px;
+}
